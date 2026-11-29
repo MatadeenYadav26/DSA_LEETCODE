@@ -54,6 +54,7 @@
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MatadeenYadav26/DSA_LEETCODE/tree/master/0005-longest-palindromic-substring) |
 | [0013-roman-to-integer](https://github.com/MatadeenYadav26/DSA_LEETCODE/tree/master/0013-roman-to-integer) |
+| [0020-valid-parentheses](https://github.com/MatadeenYadav26/DSA_LEETCODE/tree/master/0020-valid-parentheses) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -66,4 +67,12 @@
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/MatadeenYadav26/DSA_LEETCODE/tree/master/0005-longest-palindromic-substring) |
+## Stack
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/MatadeenYadav26/DSA_LEETCODE/tree/master/0020-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/MatadeenYadav26/DSA_LEETCODE/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
